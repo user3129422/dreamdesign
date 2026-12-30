@@ -1,6 +1,6 @@
 # Dream Designs
 
-A standalone static website for Dream Designs, built with HTML, CSS and JavaScript. No framework runtime or database is required. Community links use the supplied Discord invite: https://discord.gg/a4evsczYsG.
+A standalone static website for Dream Designs, built with HTML, CSS and JavaScript. No framework runtime or database is required.
 
 ## Run locally
 
@@ -16,11 +16,14 @@ Visit http://localhost:8000.
 
 The workflow at `.github/workflows/deploy.yml` deploys the repository root whenever changes are pushed to `main`. In repository Settings → Pages, choose GitHub Actions as the deployment source.
 
-## Before launch
+## Enquiries
 
-- Replace `REPLACE_WITH_REAL_CONTACT_EMAIL` in `script.js` with the studio enquiry email. Until configured, the form directs visitors to Discord.
-- Replace the concept studies with approved portfolio work when available. Current examples are clearly labelled as concept studies, not client projects.
+Dream Designs uses Discord as its only enquiry and contact channel. All project and community calls to action link to:
 
-## Discord
+https://discord.gg/a4evsczYsG
 
-All community buttons use the supplied invite URL. OAuth login, live member counts and bot-powered ticket creation are not included; those require additional Discord application or bot configuration.
+No email enquiry form or email contact is used.
+
+## Portfolio
+
+The visual examples on the website are clearly labelled concept studies, not commissioned client projects. Replace them with approved portfolio work when available.
